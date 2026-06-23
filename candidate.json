@@ -1,0 +1,38 @@
+{
+  "name": "I Don't know",
+
+  "experience_years": 2,
+
+  "skills": [
+    "Python",
+    "Docker",
+    "AWS",
+    "Machine Learning"
+  ],
+
+  "certifications": [
+    "AWS Cloud Practitioner",
+    "Google Data Analytics"
+  ],
+
+  "projects": [
+    {
+      "name": "AI Chatbot",
+      "github": true,
+      "readme": true,
+      "deployment": true
+    },
+    {
+      "name": "Cloud Deployment",
+      "github": true,
+      "readme": false,
+      "deployment": false
+    }
+  ],
+
+  "career_progression": [
+    "Intern",
+    "Junior Engineer",
+    "Software Engineer"
+  ]
+}
